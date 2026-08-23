@@ -1,0 +1,32 @@
+/Users/karthickjaisankar/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Loading pretrained model
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 4437.37it/s]
+Loading datasets
+Training
+Trainable parameters: 0.076% (5.767M/7615.617M)
+Starting training..., iters: 120
+Calculating loss...:   0%|          | 0/7 [00:00<?, ?it/s]Calculating loss...:  14%|█▍        | 1/7 [00:07<00:44,  7.34s/it]Calculating loss...:  29%|██▊       | 2/7 [00:12<00:30,  6.17s/it]Calculating loss...:  43%|████▎     | 3/7 [00:17<00:23,  5.75s/it]Calculating loss...:  57%|█████▋    | 4/7 [00:23<00:17,  5.77s/it]Calculating loss...:  71%|███████▏  | 5/7 [00:30<00:12,  6.19s/it]Calculating loss...:  86%|████████▌ | 6/7 [00:35<00:05,  5.84s/it]Calculating loss...: 100%|██████████| 7/7 [00:41<00:00,  5.72s/it]Calculating loss...: 100%|██████████| 7/7 [00:41<00:00,  5.90s/it]
+Iter 1: Val loss 2.728, Val took 41.307s
+Iter 10: Train loss 1.758, Learning Rate 1.000e-05, It/sec 0.090, Tokens/sec 44.854, Trained Tokens 5006, Peak mem 5.797 GB
+Iter 20: Train loss 0.472, Learning Rate 1.000e-05, It/sec 0.071, Tokens/sec 35.719, Trained Tokens 10013, Peak mem 5.797 GB
+Iter 30: Train loss 0.235, Learning Rate 1.000e-05, It/sec 0.082, Tokens/sec 41.968, Trained Tokens 15115, Peak mem 5.797 GB
+Iter 40: Train loss 0.201, Learning Rate 1.000e-05, It/sec 0.103, Tokens/sec 52.386, Trained Tokens 20207, Peak mem 5.797 GB
+Iter 50: Train loss 0.181, Learning Rate 1.000e-05, It/sec 0.100, Tokens/sec 51.116, Trained Tokens 25307, Peak mem 5.797 GB
+Calculating loss...:   0%|          | 0/7 [00:00<?, ?it/s]Calculating loss...:  14%|█▍        | 1/7 [00:05<00:34,  5.83s/it]Calculating loss...:  29%|██▊       | 2/7 [00:11<00:27,  5.50s/it]Calculating loss...:  43%|████▎     | 3/7 [00:16<00:21,  5.41s/it]Calculating loss...:  57%|█████▋    | 4/7 [00:22<00:17,  5.84s/it]Calculating loss...:  71%|███████▏  | 5/7 [00:28<00:11,  5.85s/it]Calculating loss...:  86%|████████▌ | 6/7 [00:34<00:05,  5.67s/it]Calculating loss...: 100%|██████████| 7/7 [00:39<00:00,  5.55s/it]Calculating loss...: 100%|██████████| 7/7 [00:39<00:00,  5.63s/it]
+Iter 60: Val loss 0.175, Val took 39.451s
+Iter 60: Train loss 0.170, Learning Rate 1.000e-05, It/sec 0.093, Tokens/sec 47.306, Trained Tokens 30390, Peak mem 5.797 GB
+Iter 60: Saved adapter weights to adapters/adapters.safetensors and adapters/0000060_adapters.safetensors.
+Iter 70: Train loss 0.172, Learning Rate 1.000e-05, It/sec 0.056, Tokens/sec 28.702, Trained Tokens 35516, Peak mem 5.819 GB
+Iter 80: Train loss 0.170, Learning Rate 1.000e-05, It/sec 0.076, Tokens/sec 38.850, Trained Tokens 40615, Peak mem 5.819 GB
+Iter 90: Train loss 0.161, Learning Rate 1.000e-05, It/sec 0.077, Tokens/sec 38.243, Trained Tokens 45604, Peak mem 5.819 GB
+Iter 100: Train loss 0.170, Learning Rate 1.000e-05, It/sec 0.048, Tokens/sec 24.863, Trained Tokens 50737, Peak mem 5.819 GB
+Iter 110: Train loss 0.161, Learning Rate 1.000e-05, It/sec 0.056, Tokens/sec 27.890, Trained Tokens 55700, Peak mem 5.819 GB
+Calculating loss...:   0%|          | 0/7 [00:00<?, ?it/s]Calculating loss...:  14%|█▍        | 1/7 [00:05<00:35,  5.88s/it]Calculating loss...:  29%|██▊       | 2/7 [00:12<00:31,  6.37s/it]Calculating loss...:  43%|████▎     | 3/7 [00:18<00:23,  5.98s/it]Calculating loss...:  57%|█████▋    | 4/7 [00:25<00:19,  6.47s/it]Calculating loss...:  71%|███████▏  | 5/7 [00:31<00:12,  6.18s/it]Calculating loss...:  86%|████████▌ | 6/7 [00:37<00:06,  6.21s/it]Calculating loss...: 100%|██████████| 7/7 [00:42<00:00,  5.96s/it]Calculating loss...: 100%|██████████| 7/7 [00:42<00:00,  6.10s/it]
+Iter 120: Val loss 0.177, Val took 42.789s
+Iter 120: Train loss 0.153, Learning Rate 1.000e-05, It/sec 0.064, Tokens/sec 33.886, Trained Tokens 60987, Peak mem 5.819 GB
+Iter 120: Saved adapter weights to adapters/adapters.safetensors and adapters/0000120_adapters.safetensors.
+Saved final weights to adapters/adapters.safetensors.
+Testing
+Calculating loss...:   0%|          | 0/2 [00:00<?, ?it/s]Calculating loss...:  50%|█████     | 1/2 [00:07<00:07,  7.12s/it]Calculating loss...: 100%|██████████| 2/2 [00:13<00:00,  6.64s/it]Calculating loss...: 100%|██████████| 2/2 [00:13<00:00,  6.72s/it]
+Test loss 0.162, Test ppl 1.176.

@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+*.pyc
+finetune/adapters/0000*_adapters.safetensors
+finetune/download_log.txt

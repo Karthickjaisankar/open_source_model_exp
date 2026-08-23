@@ -1,0 +1,17 @@
+/Users/karthickjaisankar/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 4054.21it/s]
+==========
+**Verdict:** Gross adds in Northeast declined 6.6% year-over-year in 2026-04, to 90,243.
+
+**Key drivers:**
+- Retail store closures: -5.1pp, pulled adds down
+- Seasonal back-to-school lull: -3.7pp, pulled adds down
+- Port-in incentive campaign: +2.0pp, pushed adds up
+- Competitor price hike: +0.8pp, pushed adds up
+
+**Watch next:** Retail store closures is the largest drag -- worth a mitigation plan before next period.
+==========
+Prompt: 160 tokens, 90.000 tokens-per-sec
+Generation: 128 tokens, 12.566 tokens-per-sec
+Peak memory: 4.874 GB

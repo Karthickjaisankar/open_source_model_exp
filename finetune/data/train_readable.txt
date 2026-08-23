@@ -1,0 +1,2766 @@
+======================================================================
+EXAMPLE 1
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-04",
+  "region": "Mountain West",
+  "gross_adds": 71153,
+  "yoy_change_pct": 8.8,
+  "top_factors": [
+    {
+      "name": "retail store openings",
+      "effect_pct": 5.3,
+      "direction": "positive"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 3.7,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Mountain West grew 8.8% year-over-year in 2026-04, to 71,153.
+
+**Key drivers:**
+- Retail store openings: +5.3pp, pushed adds up
+- 5G coverage expansion: +3.7pp, pushed adds up
+
+**Watch next:** If retail store openings continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 2
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-03",
+  "region": "Pacific",
+  "gross_adds": 129707,
+  "yoy_change_pct": -5.1,
+  "top_factors": [
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -4.9,
+      "direction": "negative"
+    },
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -4.4,
+      "direction": "negative"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 3.6,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific declined 5.1% year-over-year in 2026-03, to 129,707.
+
+**Key drivers:**
+- Competitor promo pricing: -4.9pp, pulled adds down
+- Seasonal back-to-school lull: -4.4pp, pulled adds down
+- 5G coverage expansion: +3.6pp, pushed adds up
+
+**Watch next:** Competitor promo pricing is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 3
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-08",
+  "region": "Southeast",
+  "gross_adds": 66419,
+  "yoy_change_pct": 5.4,
+  "top_factors": [
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 4.2,
+      "direction": "positive"
+    },
+    {
+      "name": "retail store openings",
+      "effect_pct": 2.3,
+      "direction": "positive"
+    },
+    {
+      "name": "retail store closures",
+      "effect_pct": -2.1,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southeast grew 5.4% year-over-year in 2026-08, to 66,419.
+
+**Key drivers:**
+- Port-in incentive campaign: +4.2pp, pushed adds up
+- Retail store openings: +2.3pp, pushed adds up
+- Retail store closures: -2.1pp, pulled adds down
+
+**Watch next:** If port-in incentive campaign continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 4
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-01",
+  "region": "Pacific",
+  "gross_adds": 94363,
+  "yoy_change_pct": 6.0,
+  "top_factors": [
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 4.5,
+      "direction": "positive"
+    },
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 4.1,
+      "direction": "positive"
+    },
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -3.5,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific grew 6.0% year-over-year in 2026-01, to 94,363.
+
+**Key drivers:**
+- 5G coverage expansion: +4.5pp, pushed adds up
+- Digital-only signup flow: +4.1pp, pushed adds up
+- Seasonal back-to-school lull: -3.5pp, pulled adds down
+
+**Watch next:** If 5G coverage expansion continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 5
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-05",
+  "region": "Southwest",
+  "gross_adds": 150143,
+  "yoy_change_pct": 4.9,
+  "top_factors": [
+    {
+      "name": "referral bonus program",
+      "effect_pct": 4.7,
+      "direction": "positive"
+    },
+    {
+      "name": "handset bundling discount",
+      "effect_pct": 4.1,
+      "direction": "positive"
+    },
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -3.7,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest grew 4.9% year-over-year in 2026-05, to 150,143.
+
+**Key drivers:**
+- Referral bonus program: +4.7pp, pushed adds up
+- Handset bundling discount: +4.1pp, pushed adds up
+- Seasonal back-to-school lull: -3.7pp, pulled adds down
+
+**Watch next:** If referral bonus program continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 6
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-03",
+  "region": "Midwest",
+  "gross_adds": 86446,
+  "yoy_change_pct": -6.0,
+  "top_factors": [
+    {
+      "name": "regional economic downturn",
+      "effect_pct": -4.3,
+      "direction": "negative"
+    },
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -3.1,
+      "direction": "negative"
+    },
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 2.0,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Midwest declined 6.0% year-over-year in 2026-03, to 86,446.
+
+**Key drivers:**
+- Regional economic downturn: -4.3pp, pulled adds down
+- Competitor promo pricing: -3.1pp, pulled adds down
+- Digital-only signup flow: +2.0pp, pushed adds up
+
+**Watch next:** Regional economic downturn is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 7
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-03",
+  "region": "Midwest",
+  "gross_adds": 60470,
+  "yoy_change_pct": -3.5,
+  "top_factors": [
+    {
+      "name": "regional economic downturn",
+      "effect_pct": -4.2,
+      "direction": "negative"
+    },
+    {
+      "name": "retail store closures",
+      "effect_pct": -2.6,
+      "direction": "negative"
+    },
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 2.4,
+      "direction": "positive"
+    },
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 1.2,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Midwest declined 3.5% year-over-year in 2026-03, to 60,470.
+
+**Key drivers:**
+- Regional economic downturn: -4.2pp, pulled adds down
+- Retail store closures: -2.6pp, pulled adds down
+- Port-in incentive campaign: +2.4pp, pushed adds up
+- Digital-only signup flow: +1.2pp, pushed adds up
+
+**Watch next:** Regional economic downturn is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 8
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-05",
+  "region": "Midwest",
+  "gross_adds": 128838,
+  "yoy_change_pct": 0.6,
+  "top_factors": [
+    {
+      "name": "handset bundling discount",
+      "effect_pct": 3.6,
+      "direction": "positive"
+    },
+    {
+      "name": "retail store closures",
+      "effect_pct": -3.1,
+      "direction": "negative"
+    },
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 1.4,
+      "direction": "positive"
+    },
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -1.0,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Midwest grew 0.6% year-over-year in 2026-05, to 128,838.
+
+**Key drivers:**
+- Handset bundling discount: +3.6pp, pushed adds up
+- Retail store closures: -3.1pp, pulled adds down
+- Digital-only signup flow: +1.4pp, pushed adds up
+- Dealer commission cut: -1.0pp, pulled adds down
+
+**Watch next:** If handset bundling discount continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 9
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-01",
+  "region": "Midwest",
+  "gross_adds": 168267,
+  "yoy_change_pct": -3.0,
+  "top_factors": [
+    {
+      "name": "competitor price hike",
+      "effect_pct": 5.3,
+      "direction": "positive"
+    },
+    {
+      "name": "retail store closures",
+      "effect_pct": -5.3,
+      "direction": "negative"
+    },
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -2.5,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Midwest declined 3.0% year-over-year in 2026-01, to 168,267.
+
+**Key drivers:**
+- Competitor price hike: +5.3pp, pushed adds up
+- Retail store closures: -5.3pp, pulled adds down
+- Dealer commission cut: -2.5pp, pulled adds down
+
+**Watch next:** If competitor price hike continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 10
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-06",
+  "region": "Midwest",
+  "gross_adds": 138738,
+  "yoy_change_pct": 7.5,
+  "top_factors": [
+    {
+      "name": "competitor price hike",
+      "effect_pct": 3.4,
+      "direction": "positive"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 3.2,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Midwest grew 7.5% year-over-year in 2026-06, to 138,738.
+
+**Key drivers:**
+- Competitor price hike: +3.4pp, pushed adds up
+- 5G coverage expansion: +3.2pp, pushed adds up
+
+**Watch next:** If competitor price hike continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 11
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-05",
+  "region": "Northeast",
+  "gross_adds": 76952,
+  "yoy_change_pct": -4.3,
+  "top_factors": [
+    {
+      "name": "retail store closures",
+      "effect_pct": -3.3,
+      "direction": "negative"
+    },
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -2.8,
+      "direction": "negative"
+    },
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 1.0,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Northeast declined 4.3% year-over-year in 2026-05, to 76,952.
+
+**Key drivers:**
+- Retail store closures: -3.3pp, pulled adds down
+- Seasonal back-to-school lull: -2.8pp, pulled adds down
+- Port-in incentive campaign: +1.0pp, pushed adds up
+
+**Watch next:** Retail store closures is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 12
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-01",
+  "region": "Southeast",
+  "gross_adds": 92826,
+  "yoy_change_pct": 0.3,
+  "top_factors": [
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 4.2,
+      "direction": "positive"
+    },
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -3.3,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southeast grew 0.3% year-over-year in 2026-01, to 92,826.
+
+**Key drivers:**
+- 5G coverage expansion: +4.2pp, pushed adds up
+- Seasonal back-to-school lull: -3.3pp, pulled adds down
+
+**Watch next:** If 5G coverage expansion continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 13
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-07",
+  "region": "Mountain West",
+  "gross_adds": 65328,
+  "yoy_change_pct": -0.2,
+  "top_factors": [
+    {
+      "name": "competitor price hike",
+      "effect_pct": 5.0,
+      "direction": "positive"
+    },
+    {
+      "name": "retail store closures",
+      "effect_pct": -4.3,
+      "direction": "negative"
+    },
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -2.3,
+      "direction": "negative"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 1.9,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Mountain West declined 0.2% year-over-year in 2026-07, to 65,328.
+
+**Key drivers:**
+- Competitor price hike: +5.0pp, pushed adds up
+- Retail store closures: -4.3pp, pulled adds down
+- Seasonal back-to-school lull: -2.3pp, pulled adds down
+- 5G coverage expansion: +1.9pp, pushed adds up
+
+**Watch next:** If competitor price hike continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 14
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-03",
+  "region": "Northeast",
+  "gross_adds": 78554,
+  "yoy_change_pct": -4.0,
+  "top_factors": [
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -3.9,
+      "direction": "negative"
+    },
+    {
+      "name": "competitor price hike",
+      "effect_pct": 3.2,
+      "direction": "positive"
+    },
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -3.0,
+      "direction": "negative"
+    },
+    {
+      "name": "network outage incidents",
+      "effect_pct": -0.9,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Northeast declined 4.0% year-over-year in 2026-03, to 78,554.
+
+**Key drivers:**
+- Dealer commission cut: -3.9pp, pulled adds down
+- Competitor price hike: +3.2pp, pushed adds up
+- Competitor promo pricing: -3.0pp, pulled adds down
+- Network outage incidents: -0.9pp, pulled adds down
+
+**Watch next:** Dealer commission cut is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 15
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-06",
+  "region": "Southeast",
+  "gross_adds": 169983,
+  "yoy_change_pct": 8.1,
+  "top_factors": [
+    {
+      "name": "competitor price hike",
+      "effect_pct": 5.0,
+      "direction": "positive"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 2.5,
+      "direction": "positive"
+    },
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -2.4,
+      "direction": "negative"
+    },
+    {
+      "name": "referral bonus program",
+      "effect_pct": 2.0,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southeast grew 8.1% year-over-year in 2026-06, to 169,983.
+
+**Key drivers:**
+- Competitor price hike: +5.0pp, pushed adds up
+- 5G coverage expansion: +2.5pp, pushed adds up
+- Dealer commission cut: -2.4pp, pulled adds down
+- Referral bonus program: +2.0pp, pushed adds up
+
+**Watch next:** If competitor price hike continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 16
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-06",
+  "region": "Southwest",
+  "gross_adds": 149465,
+  "yoy_change_pct": 0.5,
+  "top_factors": [
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -4.4,
+      "direction": "negative"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 3.0,
+      "direction": "positive"
+    },
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 1.6,
+      "direction": "positive"
+    },
+    {
+      "name": "referral bonus program",
+      "effect_pct": 0.9,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest grew 0.5% year-over-year in 2026-06, to 149,465.
+
+**Key drivers:**
+- Competitor promo pricing: -4.4pp, pulled adds down
+- 5G coverage expansion: +3.0pp, pushed adds up
+- Digital-only signup flow: +1.6pp, pushed adds up
+- Referral bonus program: +0.9pp, pushed adds up
+
+**Watch next:** Competitor promo pricing is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 17
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-05",
+  "region": "Southwest",
+  "gross_adds": 152588,
+  "yoy_change_pct": 3.2,
+  "top_factors": [
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 1.7,
+      "direction": "positive"
+    },
+    {
+      "name": "referral bonus program",
+      "effect_pct": 1.7,
+      "direction": "positive"
+    },
+    {
+      "name": "regional economic downturn",
+      "effect_pct": -1.5,
+      "direction": "negative"
+    },
+    {
+      "name": "handset bundling discount",
+      "effect_pct": 1.3,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest grew 3.2% year-over-year in 2026-05, to 152,588.
+
+**Key drivers:**
+- Port-in incentive campaign: +1.7pp, pushed adds up
+- Referral bonus program: +1.7pp, pushed adds up
+- Regional economic downturn: -1.5pp, pulled adds down
+- Handset bundling discount: +1.3pp, pushed adds up
+
+**Watch next:** If port-in incentive campaign continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 18
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-04",
+  "region": "Southeast",
+  "gross_adds": 122299,
+  "yoy_change_pct": -0.1,
+  "top_factors": [
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -5.3,
+      "direction": "negative"
+    },
+    {
+      "name": "referral bonus program",
+      "effect_pct": 4.1,
+      "direction": "positive"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 2.1,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southeast declined 0.1% year-over-year in 2026-04, to 122,299.
+
+**Key drivers:**
+- Competitor promo pricing: -5.3pp, pulled adds down
+- Referral bonus program: +4.1pp, pushed adds up
+- 5G coverage expansion: +2.1pp, pushed adds up
+
+**Watch next:** Competitor promo pricing is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 19
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-01",
+  "region": "Northeast",
+  "gross_adds": 71265,
+  "yoy_change_pct": 2.7,
+  "top_factors": [
+    {
+      "name": "customer service wait times",
+      "effect_pct": -5.2,
+      "direction": "negative"
+    },
+    {
+      "name": "referral bonus program",
+      "effect_pct": 3.4,
+      "direction": "positive"
+    },
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 3.3,
+      "direction": "positive"
+    },
+    {
+      "name": "competitor price hike",
+      "effect_pct": 0.9,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Northeast grew 2.7% year-over-year in 2026-01, to 71,265.
+
+**Key drivers:**
+- Customer service wait times: -5.2pp, pulled adds down
+- Referral bonus program: +3.4pp, pushed adds up
+- Port-in incentive campaign: +3.3pp, pushed adds up
+- Competitor price hike: +0.9pp, pushed adds up
+
+**Watch next:** Customer service wait times is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 20
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-07",
+  "region": "Mountain West",
+  "gross_adds": 160179,
+  "yoy_change_pct": -3.7,
+  "top_factors": [
+    {
+      "name": "retail store closures",
+      "effect_pct": -3.6,
+      "direction": "negative"
+    },
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -2.0,
+      "direction": "negative"
+    },
+    {
+      "name": "retail store openings",
+      "effect_pct": 1.3,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Mountain West declined 3.7% year-over-year in 2026-07, to 160,179.
+
+**Key drivers:**
+- Retail store closures: -3.6pp, pulled adds down
+- Dealer commission cut: -2.0pp, pulled adds down
+- Retail store openings: +1.3pp, pushed adds up
+
+**Watch next:** Retail store closures is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 21
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-03",
+  "region": "Midwest",
+  "gross_adds": 64226,
+  "yoy_change_pct": -14.2,
+  "top_factors": [
+    {
+      "name": "retail store closures",
+      "effect_pct": -5.2,
+      "direction": "negative"
+    },
+    {
+      "name": "network outage incidents",
+      "effect_pct": -5.1,
+      "direction": "negative"
+    },
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -3.0,
+      "direction": "negative"
+    },
+    {
+      "name": "customer service wait times",
+      "effect_pct": -1.0,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Midwest declined 14.2% year-over-year in 2026-03, to 64,226.
+
+**Key drivers:**
+- Retail store closures: -5.2pp, pulled adds down
+- Network outage incidents: -5.1pp, pulled adds down
+- Dealer commission cut: -3.0pp, pulled adds down
+- Customer service wait times: -1.0pp, pulled adds down
+
+**Watch next:** Retail store closures is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 22
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-02",
+  "region": "Southeast",
+  "gross_adds": 127093,
+  "yoy_change_pct": 1.8,
+  "top_factors": [
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 1.8,
+      "direction": "positive"
+    },
+    {
+      "name": "customer service wait times",
+      "effect_pct": -0.9,
+      "direction": "negative"
+    },
+    {
+      "name": "retail store openings",
+      "effect_pct": 0.8,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southeast grew 1.8% year-over-year in 2026-02, to 127,093.
+
+**Key drivers:**
+- Port-in incentive campaign: +1.8pp, pushed adds up
+- Customer service wait times: -0.9pp, pulled adds down
+- Retail store openings: +0.8pp, pushed adds up
+
+**Watch next:** If port-in incentive campaign continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 23
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-05",
+  "region": "Southwest",
+  "gross_adds": 125898,
+  "yoy_change_pct": -2.1,
+  "top_factors": [
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -4.6,
+      "direction": "negative"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 1.3,
+      "direction": "positive"
+    },
+    {
+      "name": "referral bonus program",
+      "effect_pct": 1.0,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest declined 2.1% year-over-year in 2026-05, to 125,898.
+
+**Key drivers:**
+- Competitor promo pricing: -4.6pp, pulled adds down
+- 5G coverage expansion: +1.3pp, pushed adds up
+- Referral bonus program: +1.0pp, pushed adds up
+
+**Watch next:** Competitor promo pricing is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 24
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-07",
+  "region": "Southeast",
+  "gross_adds": 126972,
+  "yoy_change_pct": 2.9,
+  "top_factors": [
+    {
+      "name": "referral bonus program",
+      "effect_pct": 4.4,
+      "direction": "positive"
+    },
+    {
+      "name": "customer service wait times",
+      "effect_pct": -2.7,
+      "direction": "negative"
+    },
+    {
+      "name": "handset bundling discount",
+      "effect_pct": 0.7,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southeast grew 2.9% year-over-year in 2026-07, to 126,972.
+
+**Key drivers:**
+- Referral bonus program: +4.4pp, pushed adds up
+- Customer service wait times: -2.7pp, pulled adds down
+- Handset bundling discount: +0.7pp, pushed adds up
+
+**Watch next:** If referral bonus program continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 25
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-07",
+  "region": "Pacific",
+  "gross_adds": 179986,
+  "yoy_change_pct": -1.0,
+  "top_factors": [
+    {
+      "name": "network outage incidents",
+      "effect_pct": -3.2,
+      "direction": "negative"
+    },
+    {
+      "name": "retail store openings",
+      "effect_pct": 1.8,
+      "direction": "positive"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 1.1,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific declined 1.0% year-over-year in 2026-07, to 179,986.
+
+**Key drivers:**
+- Network outage incidents: -3.2pp, pulled adds down
+- Retail store openings: +1.8pp, pushed adds up
+- 5G coverage expansion: +1.1pp, pushed adds up
+
+**Watch next:** Network outage incidents is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 26
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-04",
+  "region": "Pacific",
+  "gross_adds": 110866,
+  "yoy_change_pct": -8.5,
+  "top_factors": [
+    {
+      "name": "network outage incidents",
+      "effect_pct": -5.5,
+      "direction": "negative"
+    },
+    {
+      "name": "customer service wait times",
+      "effect_pct": -3.2,
+      "direction": "negative"
+    },
+    {
+      "name": "referral bonus program",
+      "effect_pct": 0.6,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific declined 8.5% year-over-year in 2026-04, to 110,866.
+
+**Key drivers:**
+- Network outage incidents: -5.5pp, pulled adds down
+- Customer service wait times: -3.2pp, pulled adds down
+- Referral bonus program: +0.6pp, pushed adds up
+
+**Watch next:** Network outage incidents is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 27
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-02",
+  "region": "Southeast",
+  "gross_adds": 169399,
+  "yoy_change_pct": 3.3,
+  "top_factors": [
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 4.1,
+      "direction": "positive"
+    },
+    {
+      "name": "customer service wait times",
+      "effect_pct": -1.6,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southeast grew 3.3% year-over-year in 2026-02, to 169,399.
+
+**Key drivers:**
+- Port-in incentive campaign: +4.1pp, pushed adds up
+- Customer service wait times: -1.6pp, pulled adds down
+
+**Watch next:** If port-in incentive campaign continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 28
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-02",
+  "region": "Pacific",
+  "gross_adds": 101849,
+  "yoy_change_pct": -2.8,
+  "top_factors": [
+    {
+      "name": "network outage incidents",
+      "effect_pct": -4.9,
+      "direction": "negative"
+    },
+    {
+      "name": "handset bundling discount",
+      "effect_pct": 1.6,
+      "direction": "positive"
+    },
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 0.7,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific declined 2.8% year-over-year in 2026-02, to 101,849.
+
+**Key drivers:**
+- Network outage incidents: -4.9pp, pulled adds down
+- Handset bundling discount: +1.6pp, pushed adds up
+- Digital-only signup flow: +0.7pp, pushed adds up
+
+**Watch next:** Network outage incidents is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 29
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-04",
+  "region": "Southwest",
+  "gross_adds": 154315,
+  "yoy_change_pct": -1.7,
+  "top_factors": [
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -3.6,
+      "direction": "negative"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 2.6,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest declined 1.7% year-over-year in 2026-04, to 154,315.
+
+**Key drivers:**
+- Dealer commission cut: -3.6pp, pulled adds down
+- 5G coverage expansion: +2.6pp, pushed adds up
+
+**Watch next:** Dealer commission cut is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 30
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-05",
+  "region": "Mountain West",
+  "gross_adds": 144820,
+  "yoy_change_pct": -4.2,
+  "top_factors": [
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -5.2,
+      "direction": "negative"
+    },
+    {
+      "name": "regional economic downturn",
+      "effect_pct": -3.6,
+      "direction": "negative"
+    },
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 2.3,
+      "direction": "positive"
+    },
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 2.3,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Mountain West declined 4.2% year-over-year in 2026-05, to 144,820.
+
+**Key drivers:**
+- Dealer commission cut: -5.2pp, pulled adds down
+- Regional economic downturn: -3.6pp, pulled adds down
+- Digital-only signup flow: +2.3pp, pushed adds up
+- Port-in incentive campaign: +2.3pp, pushed adds up
+
+**Watch next:** Dealer commission cut is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 31
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-07",
+  "region": "Southeast",
+  "gross_adds": 145982,
+  "yoy_change_pct": -1.9,
+  "top_factors": [
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 3.9,
+      "direction": "positive"
+    },
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -3.8,
+      "direction": "negative"
+    },
+    {
+      "name": "retail store closures",
+      "effect_pct": -1.2,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southeast declined 1.9% year-over-year in 2026-07, to 145,982.
+
+**Key drivers:**
+- Digital-only signup flow: +3.9pp, pushed adds up
+- Competitor promo pricing: -3.8pp, pulled adds down
+- Retail store closures: -1.2pp, pulled adds down
+
+**Watch next:** If digital-only signup flow continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 32
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-05",
+  "region": "Southwest",
+  "gross_adds": 138483,
+  "yoy_change_pct": 0.8,
+  "top_factors": [
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -2.9,
+      "direction": "negative"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 2.8,
+      "direction": "positive"
+    },
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 1.4,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest grew 0.8% year-over-year in 2026-05, to 138,483.
+
+**Key drivers:**
+- Dealer commission cut: -2.9pp, pulled adds down
+- 5G coverage expansion: +2.8pp, pushed adds up
+- Digital-only signup flow: +1.4pp, pushed adds up
+
+**Watch next:** Dealer commission cut is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 33
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-03",
+  "region": "Pacific",
+  "gross_adds": 94438,
+  "yoy_change_pct": 8.3,
+  "top_factors": [
+    {
+      "name": "retail store openings",
+      "effect_pct": 3.6,
+      "direction": "positive"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 3.2,
+      "direction": "positive"
+    },
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 2.2,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific grew 8.3% year-over-year in 2026-03, to 94,438.
+
+**Key drivers:**
+- Retail store openings: +3.6pp, pushed adds up
+- 5G coverage expansion: +3.2pp, pushed adds up
+- Port-in incentive campaign: +2.2pp, pushed adds up
+
+**Watch next:** If retail store openings continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 34
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-03",
+  "region": "Southeast",
+  "gross_adds": 115909,
+  "yoy_change_pct": 5.1,
+  "top_factors": [
+    {
+      "name": "competitor price hike",
+      "effect_pct": 3.7,
+      "direction": "positive"
+    },
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 1.6,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southeast grew 5.1% year-over-year in 2026-03, to 115,909.
+
+**Key drivers:**
+- Competitor price hike: +3.7pp, pushed adds up
+- Digital-only signup flow: +1.6pp, pushed adds up
+
+**Watch next:** If competitor price hike continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 35
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-01",
+  "region": "Southeast",
+  "gross_adds": 169705,
+  "yoy_change_pct": 3.9,
+  "top_factors": [
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 4.2,
+      "direction": "positive"
+    },
+    {
+      "name": "competitor price hike",
+      "effect_pct": 1.9,
+      "direction": "positive"
+    },
+    {
+      "name": "regional economic downturn",
+      "effect_pct": -1.4,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southeast grew 3.9% year-over-year in 2026-01, to 169,705.
+
+**Key drivers:**
+- 5G coverage expansion: +4.2pp, pushed adds up
+- Competitor price hike: +1.9pp, pushed adds up
+- Regional economic downturn: -1.4pp, pulled adds down
+
+**Watch next:** If 5G coverage expansion continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 36
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-02",
+  "region": "Pacific",
+  "gross_adds": 107278,
+  "yoy_change_pct": -0.1,
+  "top_factors": [
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -5.2,
+      "direction": "negative"
+    },
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 4.7,
+      "direction": "positive"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 2.0,
+      "direction": "positive"
+    },
+    {
+      "name": "customer service wait times",
+      "effect_pct": -1.1,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific declined 0.1% year-over-year in 2026-02, to 107,278.
+
+**Key drivers:**
+- Seasonal back-to-school lull: -5.2pp, pulled adds down
+- Digital-only signup flow: +4.7pp, pushed adds up
+- 5G coverage expansion: +2.0pp, pushed adds up
+- Customer service wait times: -1.1pp, pulled adds down
+
+**Watch next:** Seasonal back-to-school lull is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 37
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-04",
+  "region": "Southwest",
+  "gross_adds": 94736,
+  "yoy_change_pct": -3.6,
+  "top_factors": [
+    {
+      "name": "network outage incidents",
+      "effect_pct": -5.0,
+      "direction": "negative"
+    },
+    {
+      "name": "competitor price hike",
+      "effect_pct": 3.6,
+      "direction": "positive"
+    },
+    {
+      "name": "retail store closures",
+      "effect_pct": -3.0,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest declined 3.6% year-over-year in 2026-04, to 94,736.
+
+**Key drivers:**
+- Network outage incidents: -5.0pp, pulled adds down
+- Competitor price hike: +3.6pp, pushed adds up
+- Retail store closures: -3.0pp, pulled adds down
+
+**Watch next:** Network outage incidents is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 38
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-01",
+  "region": "Pacific",
+  "gross_adds": 119853,
+  "yoy_change_pct": 4.2,
+  "top_factors": [
+    {
+      "name": "competitor price hike",
+      "effect_pct": 5.4,
+      "direction": "positive"
+    },
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 3.0,
+      "direction": "positive"
+    },
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -2.6,
+      "direction": "negative"
+    },
+    {
+      "name": "customer service wait times",
+      "effect_pct": -1.5,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific grew 4.2% year-over-year in 2026-01, to 119,853.
+
+**Key drivers:**
+- Competitor price hike: +5.4pp, pushed adds up
+- Port-in incentive campaign: +3.0pp, pushed adds up
+- Seasonal back-to-school lull: -2.6pp, pulled adds down
+- Customer service wait times: -1.5pp, pulled adds down
+
+**Watch next:** If competitor price hike continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 39
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-03",
+  "region": "Mountain West",
+  "gross_adds": 73507,
+  "yoy_change_pct": 3.9,
+  "top_factors": [
+    {
+      "name": "handset bundling discount",
+      "effect_pct": 4.1,
+      "direction": "positive"
+    },
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -3.6,
+      "direction": "negative"
+    },
+    {
+      "name": "competitor price hike",
+      "effect_pct": 3.4,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Mountain West grew 3.9% year-over-year in 2026-03, to 73,507.
+
+**Key drivers:**
+- Handset bundling discount: +4.1pp, pushed adds up
+- Competitor promo pricing: -3.6pp, pulled adds down
+- Competitor price hike: +3.4pp, pushed adds up
+
+**Watch next:** If handset bundling discount continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 40
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-06",
+  "region": "Mountain West",
+  "gross_adds": 137905,
+  "yoy_change_pct": -9.8,
+  "top_factors": [
+    {
+      "name": "customer service wait times",
+      "effect_pct": -5.2,
+      "direction": "negative"
+    },
+    {
+      "name": "network outage incidents",
+      "effect_pct": -4.7,
+      "direction": "negative"
+    },
+    {
+      "name": "competitor price hike",
+      "effect_pct": 3.9,
+      "direction": "positive"
+    },
+    {
+      "name": "retail store closures",
+      "effect_pct": -2.9,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Mountain West declined 9.8% year-over-year in 2026-06, to 137,905.
+
+**Key drivers:**
+- Customer service wait times: -5.2pp, pulled adds down
+- Network outage incidents: -4.7pp, pulled adds down
+- Competitor price hike: +3.9pp, pushed adds up
+- Retail store closures: -2.9pp, pulled adds down
+
+**Watch next:** Customer service wait times is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 41
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-06",
+  "region": "Southeast",
+  "gross_adds": 92040,
+  "yoy_change_pct": 2.7,
+  "top_factors": [
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 2.3,
+      "direction": "positive"
+    },
+    {
+      "name": "referral bonus program",
+      "effect_pct": 0.6,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southeast grew 2.7% year-over-year in 2026-06, to 92,040.
+
+**Key drivers:**
+- Digital-only signup flow: +2.3pp, pushed adds up
+- Referral bonus program: +0.6pp, pushed adds up
+
+**Watch next:** If digital-only signup flow continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 42
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-04",
+  "region": "Northeast",
+  "gross_adds": 167260,
+  "yoy_change_pct": -5.8,
+  "top_factors": [
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -3.1,
+      "direction": "negative"
+    },
+    {
+      "name": "customer service wait times",
+      "effect_pct": -2.3,
+      "direction": "negative"
+    },
+    {
+      "name": "referral bonus program",
+      "effect_pct": 0.7,
+      "direction": "positive"
+    },
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -0.7,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Northeast declined 5.8% year-over-year in 2026-04, to 167,260.
+
+**Key drivers:**
+- Dealer commission cut: -3.1pp, pulled adds down
+- Customer service wait times: -2.3pp, pulled adds down
+- Referral bonus program: +0.7pp, pushed adds up
+- Seasonal back-to-school lull: -0.7pp, pulled adds down
+
+**Watch next:** Dealer commission cut is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 43
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-07",
+  "region": "Mountain West",
+  "gross_adds": 156187,
+  "yoy_change_pct": -8.3,
+  "top_factors": [
+    {
+      "name": "customer service wait times",
+      "effect_pct": -4.6,
+      "direction": "negative"
+    },
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -3.4,
+      "direction": "negative"
+    },
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -0.7,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Mountain West declined 8.3% year-over-year in 2026-07, to 156,187.
+
+**Key drivers:**
+- Customer service wait times: -4.6pp, pulled adds down
+- Competitor promo pricing: -3.4pp, pulled adds down
+- Seasonal back-to-school lull: -0.7pp, pulled adds down
+
+**Watch next:** Customer service wait times is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 44
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-08",
+  "region": "Mountain West",
+  "gross_adds": 64180,
+  "yoy_change_pct": -8.1,
+  "top_factors": [
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -5.4,
+      "direction": "negative"
+    },
+    {
+      "name": "regional economic downturn",
+      "effect_pct": -4.7,
+      "direction": "negative"
+    },
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 2.8,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Mountain West declined 8.1% year-over-year in 2026-08, to 64,180.
+
+**Key drivers:**
+- Dealer commission cut: -5.4pp, pulled adds down
+- Regional economic downturn: -4.7pp, pulled adds down
+- Port-in incentive campaign: +2.8pp, pushed adds up
+
+**Watch next:** Dealer commission cut is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 45
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-01",
+  "region": "Pacific",
+  "gross_adds": 92570,
+  "yoy_change_pct": 11.6,
+  "top_factors": [
+    {
+      "name": "competitor price hike",
+      "effect_pct": 4.3,
+      "direction": "positive"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 3.4,
+      "direction": "positive"
+    },
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 3.1,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific grew 11.6% year-over-year in 2026-01, to 92,570.
+
+**Key drivers:**
+- Competitor price hike: +4.3pp, pushed adds up
+- 5G coverage expansion: +3.4pp, pushed adds up
+- Digital-only signup flow: +3.1pp, pushed adds up
+
+**Watch next:** If competitor price hike continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 46
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-02",
+  "region": "Southeast",
+  "gross_adds": 150726,
+  "yoy_change_pct": -2.7,
+  "top_factors": [
+    {
+      "name": "regional economic downturn",
+      "effect_pct": -4.1,
+      "direction": "negative"
+    },
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 2.9,
+      "direction": "positive"
+    },
+    {
+      "name": "retail store closures",
+      "effect_pct": -2.0,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southeast declined 2.7% year-over-year in 2026-02, to 150,726.
+
+**Key drivers:**
+- Regional economic downturn: -4.1pp, pulled adds down
+- Digital-only signup flow: +2.9pp, pushed adds up
+- Retail store closures: -2.0pp, pulled adds down
+
+**Watch next:** Regional economic downturn is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 47
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-08",
+  "region": "Pacific",
+  "gross_adds": 132140,
+  "yoy_change_pct": -1.9,
+  "top_factors": [
+    {
+      "name": "handset bundling discount",
+      "effect_pct": 3.3,
+      "direction": "positive"
+    },
+    {
+      "name": "retail store closures",
+      "effect_pct": -2.7,
+      "direction": "negative"
+    },
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -1.8,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific declined 1.9% year-over-year in 2026-08, to 132,140.
+
+**Key drivers:**
+- Handset bundling discount: +3.3pp, pushed adds up
+- Retail store closures: -2.7pp, pulled adds down
+- Seasonal back-to-school lull: -1.8pp, pulled adds down
+
+**Watch next:** If handset bundling discount continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 48
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-03",
+  "region": "Southeast",
+  "gross_adds": 111750,
+  "yoy_change_pct": -1.6,
+  "top_factors": [
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -3.5,
+      "direction": "negative"
+    },
+    {
+      "name": "competitor price hike",
+      "effect_pct": 1.1,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southeast declined 1.6% year-over-year in 2026-03, to 111,750.
+
+**Key drivers:**
+- Competitor promo pricing: -3.5pp, pulled adds down
+- Competitor price hike: +1.1pp, pushed adds up
+
+**Watch next:** Competitor promo pricing is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 49
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-02",
+  "region": "Midwest",
+  "gross_adds": 146415,
+  "yoy_change_pct": -6.8,
+  "top_factors": [
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -4.6,
+      "direction": "negative"
+    },
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -2.9,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Midwest declined 6.8% year-over-year in 2026-02, to 146,415.
+
+**Key drivers:**
+- Seasonal back-to-school lull: -4.6pp, pulled adds down
+- Dealer commission cut: -2.9pp, pulled adds down
+
+**Watch next:** Seasonal back-to-school lull is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 50
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-01",
+  "region": "Pacific",
+  "gross_adds": 135642,
+  "yoy_change_pct": 3.9,
+  "top_factors": [
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 4.8,
+      "direction": "positive"
+    },
+    {
+      "name": "referral bonus program",
+      "effect_pct": 2.0,
+      "direction": "positive"
+    },
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -1.3,
+      "direction": "negative"
+    },
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -1.2,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific grew 3.9% year-over-year in 2026-01, to 135,642.
+
+**Key drivers:**
+- 5G coverage expansion: +4.8pp, pushed adds up
+- Referral bonus program: +2.0pp, pushed adds up
+- Seasonal back-to-school lull: -1.3pp, pulled adds down
+- Competitor promo pricing: -1.2pp, pulled adds down
+
+**Watch next:** If 5G coverage expansion continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 51
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-08",
+  "region": "Southwest",
+  "gross_adds": 77394,
+  "yoy_change_pct": 7.2,
+  "top_factors": [
+    {
+      "name": "retail store openings",
+      "effect_pct": 4.6,
+      "direction": "positive"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 4.4,
+      "direction": "positive"
+    },
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -3.6,
+      "direction": "negative"
+    },
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 2.2,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest grew 7.2% year-over-year in 2026-08, to 77,394.
+
+**Key drivers:**
+- Retail store openings: +4.6pp, pushed adds up
+- 5G coverage expansion: +4.4pp, pushed adds up
+- Dealer commission cut: -3.6pp, pulled adds down
+- Digital-only signup flow: +2.2pp, pushed adds up
+
+**Watch next:** If retail store openings continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 52
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-03",
+  "region": "Pacific",
+  "gross_adds": 103486,
+  "yoy_change_pct": -7.1,
+  "top_factors": [
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -3.4,
+      "direction": "negative"
+    },
+    {
+      "name": "regional economic downturn",
+      "effect_pct": -2.1,
+      "direction": "negative"
+    },
+    {
+      "name": "customer service wait times",
+      "effect_pct": -0.7,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific declined 7.1% year-over-year in 2026-03, to 103,486.
+
+**Key drivers:**
+- Dealer commission cut: -3.4pp, pulled adds down
+- Regional economic downturn: -2.1pp, pulled adds down
+- Customer service wait times: -0.7pp, pulled adds down
+
+**Watch next:** Dealer commission cut is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 53
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-07",
+  "region": "Southwest",
+  "gross_adds": 65138,
+  "yoy_change_pct": -8.7,
+  "top_factors": [
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -4.9,
+      "direction": "negative"
+    },
+    {
+      "name": "customer service wait times",
+      "effect_pct": -3.4,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest declined 8.7% year-over-year in 2026-07, to 65,138.
+
+**Key drivers:**
+- Competitor promo pricing: -4.9pp, pulled adds down
+- Customer service wait times: -3.4pp, pulled adds down
+
+**Watch next:** Competitor promo pricing is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 54
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-01",
+  "region": "Southwest",
+  "gross_adds": 142282,
+  "yoy_change_pct": -7.9,
+  "top_factors": [
+    {
+      "name": "regional economic downturn",
+      "effect_pct": -3.9,
+      "direction": "negative"
+    },
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -3.0,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest declined 7.9% year-over-year in 2026-01, to 142,282.
+
+**Key drivers:**
+- Regional economic downturn: -3.9pp, pulled adds down
+- Competitor promo pricing: -3.0pp, pulled adds down
+
+**Watch next:** Regional economic downturn is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 55
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-04",
+  "region": "Southwest",
+  "gross_adds": 118596,
+  "yoy_change_pct": -5.0,
+  "top_factors": [
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -3.0,
+      "direction": "negative"
+    },
+    {
+      "name": "regional economic downturn",
+      "effect_pct": -2.7,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest declined 5.0% year-over-year in 2026-04, to 118,596.
+
+**Key drivers:**
+- Seasonal back-to-school lull: -3.0pp, pulled adds down
+- Regional economic downturn: -2.7pp, pulled adds down
+
+**Watch next:** Seasonal back-to-school lull is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 56
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-01",
+  "region": "Pacific",
+  "gross_adds": 69216,
+  "yoy_change_pct": 5.1,
+  "top_factors": [
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 5.3,
+      "direction": "positive"
+    },
+    {
+      "name": "network outage incidents",
+      "effect_pct": -3.7,
+      "direction": "negative"
+    },
+    {
+      "name": "retail store openings",
+      "effect_pct": 3.6,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific grew 5.1% year-over-year in 2026-01, to 69,216.
+
+**Key drivers:**
+- Port-in incentive campaign: +5.3pp, pushed adds up
+- Network outage incidents: -3.7pp, pulled adds down
+- Retail store openings: +3.6pp, pushed adds up
+
+**Watch next:** If port-in incentive campaign continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 57
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-07",
+  "region": "Southwest",
+  "gross_adds": 70628,
+  "yoy_change_pct": 3.9,
+  "top_factors": [
+    {
+      "name": "referral bonus program",
+      "effect_pct": 5.1,
+      "direction": "positive"
+    },
+    {
+      "name": "regional economic downturn",
+      "effect_pct": -1.7,
+      "direction": "negative"
+    },
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 0.8,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest grew 3.9% year-over-year in 2026-07, to 70,628.
+
+**Key drivers:**
+- Referral bonus program: +5.1pp, pushed adds up
+- Regional economic downturn: -1.7pp, pulled adds down
+- Port-in incentive campaign: +0.8pp, pushed adds up
+
+**Watch next:** If referral bonus program continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 58
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-05",
+  "region": "Mountain West",
+  "gross_adds": 76772,
+  "yoy_change_pct": -4.2,
+  "top_factors": [
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -4.0,
+      "direction": "negative"
+    },
+    {
+      "name": "regional economic downturn",
+      "effect_pct": -1.1,
+      "direction": "negative"
+    },
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 0.9,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Mountain West declined 4.2% year-over-year in 2026-05, to 76,772.
+
+**Key drivers:**
+- Competitor promo pricing: -4.0pp, pulled adds down
+- Regional economic downturn: -1.1pp, pulled adds down
+- Port-in incentive campaign: +0.9pp, pushed adds up
+
+**Watch next:** Competitor promo pricing is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 59
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-03",
+  "region": "Midwest",
+  "gross_adds": 111553,
+  "yoy_change_pct": -0.1,
+  "top_factors": [
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -5.5,
+      "direction": "negative"
+    },
+    {
+      "name": "handset bundling discount",
+      "effect_pct": 5.2,
+      "direction": "positive"
+    },
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -2.2,
+      "direction": "negative"
+    },
+    {
+      "name": "competitor price hike",
+      "effect_pct": 1.5,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Midwest declined 0.1% year-over-year in 2026-03, to 111,553.
+
+**Key drivers:**
+- Dealer commission cut: -5.5pp, pulled adds down
+- Handset bundling discount: +5.2pp, pushed adds up
+- Seasonal back-to-school lull: -2.2pp, pulled adds down
+- Competitor price hike: +1.5pp, pushed adds up
+
+**Watch next:** Dealer commission cut is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 60
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-04",
+  "region": "Midwest",
+  "gross_adds": 129239,
+  "yoy_change_pct": -1.0,
+  "top_factors": [
+    {
+      "name": "retail store openings",
+      "effect_pct": 5.1,
+      "direction": "positive"
+    },
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -4.3,
+      "direction": "negative"
+    },
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -2.1,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Midwest declined 1.0% year-over-year in 2026-04, to 129,239.
+
+**Key drivers:**
+- Retail store openings: +5.1pp, pushed adds up
+- Dealer commission cut: -4.3pp, pulled adds down
+- Competitor promo pricing: -2.1pp, pulled adds down
+
+**Watch next:** If retail store openings continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 61
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-08",
+  "region": "Southwest",
+  "gross_adds": 92566,
+  "yoy_change_pct": 5.9,
+  "top_factors": [
+    {
+      "name": "retail store openings",
+      "effect_pct": 5.4,
+      "direction": "positive"
+    },
+    {
+      "name": "referral bonus program",
+      "effect_pct": 1.3,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest grew 5.9% year-over-year in 2026-08, to 92,566.
+
+**Key drivers:**
+- Retail store openings: +5.4pp, pushed adds up
+- Referral bonus program: +1.3pp, pushed adds up
+
+**Watch next:** If retail store openings continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 62
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-07",
+  "region": "Pacific",
+  "gross_adds": 161872,
+  "yoy_change_pct": -5.1,
+  "top_factors": [
+    {
+      "name": "retail store closures",
+      "effect_pct": -2.4,
+      "direction": "negative"
+    },
+    {
+      "name": "network outage incidents",
+      "effect_pct": -1.8,
+      "direction": "negative"
+    },
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -1.5,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific declined 5.1% year-over-year in 2026-07, to 161,872.
+
+**Key drivers:**
+- Retail store closures: -2.4pp, pulled adds down
+- Network outage incidents: -1.8pp, pulled adds down
+- Seasonal back-to-school lull: -1.5pp, pulled adds down
+
+**Watch next:** Retail store closures is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 63
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-08",
+  "region": "Northeast",
+  "gross_adds": 85782,
+  "yoy_change_pct": 2.0,
+  "top_factors": [
+    {
+      "name": "referral bonus program",
+      "effect_pct": 5.4,
+      "direction": "positive"
+    },
+    {
+      "name": "retail store closures",
+      "effect_pct": -3.6,
+      "direction": "negative"
+    },
+    {
+      "name": "network outage incidents",
+      "effect_pct": -0.6,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Northeast grew 2.0% year-over-year in 2026-08, to 85,782.
+
+**Key drivers:**
+- Referral bonus program: +5.4pp, pushed adds up
+- Retail store closures: -3.6pp, pulled adds down
+- Network outage incidents: -0.6pp, pulled adds down
+
+**Watch next:** If referral bonus program continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 64
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-03",
+  "region": "Mountain West",
+  "gross_adds": 116860,
+  "yoy_change_pct": 2.2,
+  "top_factors": [
+    {
+      "name": "referral bonus program",
+      "effect_pct": 2.0,
+      "direction": "positive"
+    },
+    {
+      "name": "seasonal back-to-school lull",
+      "effect_pct": -1.8,
+      "direction": "negative"
+    },
+    {
+      "name": "5G coverage expansion",
+      "effect_pct": 1.8,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Mountain West grew 2.2% year-over-year in 2026-03, to 116,860.
+
+**Key drivers:**
+- Referral bonus program: +2.0pp, pushed adds up
+- Seasonal back-to-school lull: -1.8pp, pulled adds down
+- 5G coverage expansion: +1.8pp, pushed adds up
+
+**Watch next:** If referral bonus program continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 65
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-03",
+  "region": "Southwest",
+  "gross_adds": 130333,
+  "yoy_change_pct": 7.7,
+  "top_factors": [
+    {
+      "name": "handset bundling discount",
+      "effect_pct": 4.0,
+      "direction": "positive"
+    },
+    {
+      "name": "competitor price hike",
+      "effect_pct": 2.7,
+      "direction": "positive"
+    },
+    {
+      "name": "digital-only signup flow",
+      "effect_pct": 1.0,
+      "direction": "positive"
+    },
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -0.9,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest grew 7.7% year-over-year in 2026-03, to 130,333.
+
+**Key drivers:**
+- Handset bundling discount: +4.0pp, pushed adds up
+- Competitor price hike: +2.7pp, pushed adds up
+- Digital-only signup flow: +1.0pp, pushed adds up
+- Dealer commission cut: -0.9pp, pulled adds down
+
+**Watch next:** If handset bundling discount continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 66
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-04",
+  "region": "Southeast",
+  "gross_adds": 150770,
+  "yoy_change_pct": -13.7,
+  "top_factors": [
+    {
+      "name": "retail store closures",
+      "effect_pct": -5.4,
+      "direction": "negative"
+    },
+    {
+      "name": "customer service wait times",
+      "effect_pct": -5.3,
+      "direction": "negative"
+    },
+    {
+      "name": "dealer commission cut",
+      "effect_pct": -2.4,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southeast declined 13.7% year-over-year in 2026-04, to 150,770.
+
+**Key drivers:**
+- Retail store closures: -5.4pp, pulled adds down
+- Customer service wait times: -5.3pp, pulled adds down
+- Dealer commission cut: -2.4pp, pulled adds down
+
+**Watch next:** Retail store closures is the largest drag -- worth a mitigation plan before next period.
+
+======================================================================
+EXAMPLE 67
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-05",
+  "region": "Midwest",
+  "gross_adds": 70585,
+  "yoy_change_pct": 5.2,
+  "top_factors": [
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 5.3,
+      "direction": "positive"
+    },
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -2.3,
+      "direction": "negative"
+    },
+    {
+      "name": "competitor price hike",
+      "effect_pct": 1.6,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Midwest grew 5.2% year-over-year in 2026-05, to 70,585.
+
+**Key drivers:**
+- Port-in incentive campaign: +5.3pp, pushed adds up
+- Competitor promo pricing: -2.3pp, pulled adds down
+- Competitor price hike: +1.6pp, pushed adds up
+
+**Watch next:** If port-in incentive campaign continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 68
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-04",
+  "region": "Pacific",
+  "gross_adds": 72137,
+  "yoy_change_pct": 5.0,
+  "top_factors": [
+    {
+      "name": "referral bonus program",
+      "effect_pct": 3.8,
+      "direction": "positive"
+    },
+    {
+      "name": "port-in incentive campaign",
+      "effect_pct": 2.7,
+      "direction": "positive"
+    },
+    {
+      "name": "customer service wait times",
+      "effect_pct": -2.1,
+      "direction": "negative"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Pacific grew 5.0% year-over-year in 2026-04, to 72,137.
+
+**Key drivers:**
+- Referral bonus program: +3.8pp, pushed adds up
+- Port-in incentive campaign: +2.7pp, pushed adds up
+- Customer service wait times: -2.1pp, pulled adds down
+
+**Watch next:** If referral bonus program continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 69
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-03",
+  "region": "Mountain West",
+  "gross_adds": 140160,
+  "yoy_change_pct": -3.1,
+  "top_factors": [
+    {
+      "name": "retail store openings",
+      "effect_pct": 4.5,
+      "direction": "positive"
+    },
+    {
+      "name": "competitor promo pricing",
+      "effect_pct": -4.2,
+      "direction": "negative"
+    },
+    {
+      "name": "regional economic downturn",
+      "effect_pct": -3.3,
+      "direction": "negative"
+    },
+    {
+      "name": "handset bundling discount",
+      "effect_pct": 0.7,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Mountain West declined 3.1% year-over-year in 2026-03, to 140,160.
+
+**Key drivers:**
+- Retail store openings: +4.5pp, pushed adds up
+- Competitor promo pricing: -4.2pp, pulled adds down
+- Regional economic downturn: -3.3pp, pulled adds down
+- Handset bundling discount: +0.7pp, pushed adds up
+
+**Watch next:** If retail store openings continues at this pace, expect the trend to persist into next period.
+
+======================================================================
+EXAMPLE 70
+======================================================================
+
+--- PROMPT (input) ---
+{
+  "period": "2026-02",
+  "region": "Southwest",
+  "gross_adds": 87877,
+  "yoy_change_pct": 0.5,
+  "top_factors": [
+    {
+      "name": "customer service wait times",
+      "effect_pct": -5.2,
+      "direction": "negative"
+    },
+    {
+      "name": "competitor price hike",
+      "effect_pct": 3.8,
+      "direction": "positive"
+    },
+    {
+      "name": "retail store openings",
+      "effect_pct": 2.4,
+      "direction": "positive"
+    }
+  ]
+}
+
+--- COMPLETION (target output) ---
+**Verdict:** Gross adds in Southwest grew 0.5% year-over-year in 2026-02, to 87,877.
+
+**Key drivers:**
+- Customer service wait times: -5.2pp, pulled adds down
+- Competitor price hike: +3.8pp, pushed adds up
+- Retail store openings: +2.4pp, pushed adds up
+
+**Watch next:** Customer service wait times is the largest drag -- worth a mitigation plan before next period.
+

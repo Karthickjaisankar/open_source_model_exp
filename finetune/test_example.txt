@@ -1,0 +1,11 @@
+{"period": "2026-04","region": "Northeast","gross_adds": 90243,"yoy_change_pct": -6.6,"top_factors": [{"name": "retail store closures","effect_pct": -5.1,"direction": "negative"},{"name": "seasonal back-to-school lull","effect_pct": -3.7,"direction": "negative"},{"name": "port-in incentive campaign","effect_pct": 2.0,"direction": "positive"},{"name": "competitor price hike","effect_pct": 0.8,"direction": "positive"}]}
+---EXPECTED---
+**Verdict:** Gross adds in Northeast declined 6.6% year-over-year in 2026-04, to 90,243.
+
+**Key drivers:**
+- Retail store closures: -5.1pp, pulled adds down
+- Seasonal back-to-school lull: -3.7pp, pulled adds down
+- Port-in incentive campaign: +2.0pp, pushed adds up
+- Competitor price hike: +0.8pp, pushed adds up
+
+**Watch next:** Retail store closures is the largest drag -- worth a mitigation plan before next period.

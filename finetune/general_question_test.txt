@@ -1,0 +1,15 @@
+/Users/karthickjaisankar/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 3823.43it/s]
+==========
+**Gross adds** is a term used in various contexts, but most commonly in the telecommunications, media, and customer service industries. Here, it refers to the total number of new customers, subscribers, or users acquired during a specific period, before any churn is accounted for.
+
+**Key points:**
+- **Watch next:** Gross adds is often contrasted with net adds, which is the number of customers after subtracting those who have canceled their service.
+- **Watch next:** Gross adds is a key performance indicator (KPI) for service providers, indicating the trend in customer acquisition.
+
+**Watch next:** If you're in a different industry, the term "gross adds" might have a different meaning, so it's worth clarifying the context in which you're using the term.
+==========
+Prompt: 37 tokens, 18.864 tokens-per-sec
+Generation: 160 tokens, 12.029 tokens-per-sec
+Peak memory: 4.503 GB

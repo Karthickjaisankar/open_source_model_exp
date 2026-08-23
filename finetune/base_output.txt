@@ -1,0 +1,25 @@
+/Users/karthickjaisankar/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 3862.95it/s]
+==========
+Based on the provided data for the Northeast region in April 2026, here's a summary of the gross adds and the key factors affecting the change:
+
+- **Gross Adds**: 90,243
+- **Year-over-Year (YoY) Change Percentage**: -6.6%
+- **Top Factors Affecting the Change**:
+  1. **Retail Store Closures**: Negative effect of -5.1%
+  2. **Seasonal Back-to-School Lull**: Negative effect of -3.7%
+  3. **Port-in Incentive Campaign**: Positive effect of 2.0%
+  4. **Competitor Price Hike**: Positive effect of 0.8%
+
+### Analysis:
+- The overall gross adds of 90,243 show a decline compared to the previous year, as indicated by the -6.6% YoY change.
+- The primary negative factors are the closure of retail stores (-5.1%) and the seasonal back-to-school lull (-3.7%), which are expected to have a significant impact on the growth.
+- On the positive side, the port-in incentive campaign (+2.0%) and competitor price hike (+0.8%) have contributed to some extent, but they are not enough to offset the negative effects.
+
+### Recommendations:
+1. **Address Retail Store Closures**: Focus on strategies to mitigate the impact of store closures, such as
+==========
+Prompt: 160 tokens, 56.340 tokens-per-sec
+Generation: 300 tokens, 13.585 tokens-per-sec
+Peak memory: 4.597 GB
